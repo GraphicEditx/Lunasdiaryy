@@ -1,2 +1,3 @@
-# Lunasdiaryy
-Luna's personal journal, reflections, and daily notes
+# lunasdiaryy
+
+Website and privacy policy for lunasdiaryy.
